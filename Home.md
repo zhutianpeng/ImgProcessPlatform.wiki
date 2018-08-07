@@ -11,7 +11,7 @@
 
 
 ### 3. bug “WebSocket is already in CLOSING or CLOSED state” 的解决方案：
-这个问题是由于activemq的最大fream_size超过引起的，现象是每次只能传输6,7张图片就会自动断开webSocket的连接  
+这个问题是由于activemq的最大frame_size超过引起的，现象是每次只能传输6,7张图片就会自动断开webSocket的连接  
 通过查看activeMQ的日志可知报错信息如下：  
 _org.apache.activemq.transport.stomp.ProtocolException: The maximum command length was exceeded_
 
