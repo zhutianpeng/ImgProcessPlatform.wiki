@@ -4,6 +4,7 @@
 ![js断点调试2](http://p31om3mns.bkt.clouddn.com/js%E6%96%AD%E7%82%B9%E8%B0%83%E8%AF%952.png)
 
 2. Linux环境下查看activeMQ的日志
+
 `~/apache-activemq-5.15.4/data
 tail -f activemq.log
 `
