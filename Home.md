@@ -1,5 +1,5 @@
 在本项目进行过程中学到了：
 1. js断点调试
-
+![js断点调试](http://p31om3mns.bkt.clouddn.com/js%E6%96%AD%E7%82%B9%E8%B0%83%E8%AF%951.png)
 2. Linux环境下查看activeMQ的日志
 3. 
