@@ -10,4 +10,5 @@
 `tail -f activemq.log`
 
 
-3. 
+3. bug “WebSocket is already in CLOSING or CLOSED state” 的解决方案：
+[解决方案](https://stackoverflow.com/questions/41770194/stomp-web-socket-with-activemq-maximum-frame-size-error)
