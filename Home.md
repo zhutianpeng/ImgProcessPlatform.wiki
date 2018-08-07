@@ -6,6 +6,7 @@
 2. Linux环境下查看activeMQ的日志
 
 `~/apache-activemq-5.15.4/data`
+
 `tail -f activemq.log`
 
 
