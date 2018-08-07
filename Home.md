@@ -1,14 +1,16 @@
 在本项目进行过程中学到了：
-## 1. js断点调试
+### 1. js断点调试
 ![js断点调试](http://p31om3mns.bkt.clouddn.com/js%E6%96%AD%E7%82%B9%E8%B0%83%E8%AF%951.png)
 ![js断点调试2](http://p31om3mns.bkt.clouddn.com/js%E6%96%AD%E7%82%B9%E8%B0%83%E8%AF%952.png)
 
-## 2. Linux环境下查看activeMQ的日志
+### 2. Linux环境下查看activeMQ的日志
 
 `~/apache-activemq-5.15.4/data`
 
 `tail -f activemq.log`
 
 
-## 3. bug “WebSocket is already in CLOSING or CLOSED state” 的解决方案：
-[修改stomp.js里面的FrameSize的大小限制](https://stackoverflow.com/questions/41770194/stomp-web-socket-with-activemq-maximum-frame-size-error)
+### 3. bug “WebSocket is already in CLOSING or CLOSED state” 的解决方案：
+[修改stomp.js里面的 MAX_FRAME_SIZE](https://stackoverflow.com/questions/41770194/stomp-web-socket-with-activemq-maximum-frame-size-error)
+![stomp.js修改](http://p31om3mns.bkt.clouddn.com/2018-08-07_141540.jpg)
+
